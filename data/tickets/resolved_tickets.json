@@ -1,0 +1,252 @@
+[
+  {
+    "id": "TKT001",
+    "customer_question": "Where can I generate API keys?",
+    "intent": "account",
+    "resolution": "Settings > Developer > API Keys.",
+    "tags": [
+      "account"
+    ],
+    "resolved_at": "2025-02-15"
+  },
+  {
+    "id": "TKT002",
+    "customer_question": "How do I download invoices?",
+    "intent": "billing",
+    "resolution": "Go to Billing section.",
+    "tags": [
+      "billing"
+    ],
+    "resolved_at": "2025-09-15"
+  },
+  {
+    "id": "TKT003",
+    "customer_question": "How do I download invoices?",
+    "intent": "billing",
+    "resolution": "Go to Billing section.",
+    "tags": [
+      "billing"
+    ],
+    "resolved_at": "2025-06-15"
+  },
+  {
+    "id": "TKT004",
+    "customer_question": "How do I reset my password?",
+    "intent": "account",
+    "resolution": "Use Forgot Password on login screen.",
+    "tags": [
+      "account"
+    ],
+    "resolved_at": "2025-11-15"
+  },
+  {
+    "id": "TKT005",
+    "customer_question": "How do I export my data?",
+    "intent": "how_to",
+    "resolution": "Navigate to Settings > Data Export.",
+    "tags": [
+      "how_to"
+    ],
+    "resolved_at": "2025-09-15"
+  },
+  {
+    "id": "TKT006",
+    "customer_question": "How do I export my data?",
+    "intent": "how_to",
+    "resolution": "Navigate to Settings > Data Export.",
+    "tags": [
+      "how_to"
+    ],
+    "resolved_at": "2025-08-15"
+  },
+  {
+    "id": "TKT007",
+    "customer_question": "Where can I generate API keys?",
+    "intent": "account",
+    "resolution": "Settings > Developer > API Keys.",
+    "tags": [
+      "account"
+    ],
+    "resolved_at": "2025-04-15"
+  },
+  {
+    "id": "TKT008",
+    "customer_question": "Where can I generate API keys?",
+    "intent": "account",
+    "resolution": "Settings > Developer > API Keys.",
+    "tags": [
+      "account"
+    ],
+    "resolved_at": "2025-07-15"
+  },
+  {
+    "id": "TKT009",
+    "customer_question": "Where can I generate API keys?",
+    "intent": "account",
+    "resolution": "Settings > Developer > API Keys.",
+    "tags": [
+      "account"
+    ],
+    "resolved_at": "2025-11-15"
+  },
+  {
+    "id": "TKT010",
+    "customer_question": "How do I download invoices?",
+    "intent": "billing",
+    "resolution": "Go to Billing section.",
+    "tags": [
+      "billing"
+    ],
+    "resolved_at": "2025-04-15"
+  },
+  {
+    "id": "TKT011",
+    "customer_question": "Why am I getting error 429?",
+    "intent": "bug",
+    "resolution": "Rate limit exceeded.",
+    "tags": [
+      "bug"
+    ],
+    "resolved_at": "2025-07-15"
+  },
+  {
+    "id": "TKT012",
+    "customer_question": "How do I download invoices?",
+    "intent": "billing",
+    "resolution": "Go to Billing section.",
+    "tags": [
+      "billing"
+    ],
+    "resolved_at": "2025-09-15"
+  },
+  {
+    "id": "TKT013",
+    "customer_question": "How do I export my data?",
+    "intent": "how_to",
+    "resolution": "Navigate to Settings > Data Export.",
+    "tags": [
+      "how_to"
+    ],
+    "resolved_at": "2025-06-15"
+  },
+  {
+    "id": "TKT014",
+    "customer_question": "How do I download invoices?",
+    "intent": "billing",
+    "resolution": "Go to Billing section.",
+    "tags": [
+      "billing"
+    ],
+    "resolved_at": "2025-11-15"
+  },
+  {
+    "id": "TKT015",
+    "customer_question": "How do I export my data?",
+    "intent": "how_to",
+    "resolution": "Navigate to Settings > Data Export.",
+    "tags": [
+      "how_to"
+    ],
+    "resolved_at": "2025-05-15"
+  },
+  {
+    "id": "TKT016",
+    "customer_question": "Why am I getting error 429?",
+    "intent": "bug",
+    "resolution": "Rate limit exceeded.",
+    "tags": [
+      "bug"
+    ],
+    "resolved_at": "2025-12-15"
+  },
+  {
+    "id": "TKT017",
+    "customer_question": "Where can I generate API keys?",
+    "intent": "account",
+    "resolution": "Settings > Developer > API Keys.",
+    "tags": [
+      "account"
+    ],
+    "resolved_at": "2025-05-15"
+  },
+  {
+    "id": "TKT018",
+    "customer_question": "Where can I generate API keys?",
+    "intent": "account",
+    "resolution": "Settings > Developer > API Keys.",
+    "tags": [
+      "account"
+    ],
+    "resolved_at": "2025-03-15"
+  },
+  {
+    "id": "TKT019",
+    "customer_question": "How do I reset my password?",
+    "intent": "account",
+    "resolution": "Use Forgot Password on login screen.",
+    "tags": [
+      "account"
+    ],
+    "resolved_at": "2025-06-15"
+  },
+  {
+    "id": "TKT020",
+    "customer_question": "How do I export my data?",
+    "intent": "how_to",
+    "resolution": "Navigate to Settings > Data Export.",
+    "tags": [
+      "how_to"
+    ],
+    "resolved_at": "2025-03-15"
+  },
+  {
+    "id": "TKT021",
+    "customer_question": "Where can I generate API keys?",
+    "intent": "account",
+    "resolution": "Settings > Developer > API Keys.",
+    "tags": [
+      "account"
+    ],
+    "resolved_at": "2025-11-15"
+  },
+  {
+    "id": "TKT022",
+    "customer_question": "How do I download invoices?",
+    "intent": "billing",
+    "resolution": "Go to Billing section.",
+    "tags": [
+      "billing"
+    ],
+    "resolved_at": "2025-01-15"
+  },
+  {
+    "id": "TKT023",
+    "customer_question": "Why am I getting error 429?",
+    "intent": "bug",
+    "resolution": "Rate limit exceeded.",
+    "tags": [
+      "bug"
+    ],
+    "resolved_at": "2025-12-15"
+  },
+  {
+    "id": "TKT024",
+    "customer_question": "Where can I generate API keys?",
+    "intent": "account",
+    "resolution": "Settings > Developer > API Keys.",
+    "tags": [
+      "account"
+    ],
+    "resolved_at": "2025-04-15"
+  },
+  {
+    "id": "TKT025",
+    "customer_question": "How do I export my data?",
+    "intent": "how_to",
+    "resolution": "Navigate to Settings > Data Export.",
+    "tags": [
+      "how_to"
+    ],
+    "resolved_at": "2025-08-15"
+  }
+]
